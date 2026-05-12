@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: cargarage
+      POSTGRES_USER: garage
+      POSTGRES_PASSWORD: garage
+    ports:
+      - "5432:5432"
+    volumes:
+      - garage_pg:/var/lib/postgresql/data
+
+volumes:
+  garage_pg:
