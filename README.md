@@ -131,56 +131,6 @@ frontend/         React + Vite
 obd-helper/       Python CLI
 scripts/          ensure-docker.ps1, github-login.ps1 (Windows)
 docker-compose.yml
-```
-
----
-
-## Push to your GitHub ([Mahdi2004755](https://github.com/Mahdi2004755))
-
-This folder is already a **Git** repository with an initial commit on branch **`main`**.
-
-1. On GitHub, create a **new empty repository** (no README, no `.gitignore`):  
-   [github.com/new](https://github.com/new) — repository name: **`vehicle-logbook`** (empty repo, no README).
-
-2. **Authenticate with GitHub** (Git no longer accepts your GitHub *password* over HTTPS). Pick one:
-
-   **Option A — Browser login (easiest, recommended)**  
-   From this repo folder:
-
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File scripts/github-login.ps1
-   ```
-
-   Or run: `git credential-manager github login`  
-   Complete the browser flow, then push.
-
-   **Option B — Personal Access Token (PAT)**  
-   GitHub → **Settings** → **Developer settings** → **Personal access tokens** → create a token with **`repo`** scope.  
-   When `git push` asks for a password, paste the **token** (not your GitHub password).
-
-   If you already saved a wrong password, clear it: **Windows** → *Credential Manager* → *Windows Credentials* → remove any `git:https://github.com` entry, then push again.
-
-3. In this project directory, set the remote (first time only) and push:
-
-   ```bash
-   git remote add origin https://github.com/Mahdi2004755/vehicle-logbook.git
-   git push -u origin main
-   ```
-
-   If you see `remote origin already exists`, use:
-
-   ```bash
-   git remote set-url origin https://github.com/Mahdi2004755/vehicle-logbook.git
-   git push -u origin main
-   ```
-
-   If GitHub shows a different default branch name, follow its instructions, or use:
-
-   ```bash
-   git push -u origin main:main
-   ```
-
-4. Optional: install [GitHub CLI](https://cli.github.com/) for next time: `gh auth login` then `gh repo create`.
 
 ---
 
